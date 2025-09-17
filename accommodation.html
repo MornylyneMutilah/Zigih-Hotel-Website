@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>Accommodation • Zigih Hotel & Restaurant</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com" />
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+	<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+	<link rel="stylesheet" href="style.css" />
+	<link rel="icon" href="favicon.ico" />
+</head>
+<body>
+	<header class="header" id="top">
+		<div class="container nav-container">
+			<a href="index.html" class="brand" aria-label="Zigih Hotel Home">
+				<img src="assets/logo.png.png" alt="Zigih Hotel & Restaurant logo" class="logo" />
+				<span class="brand-name">Zigih Hotel & Restaurant</span>
+			</a>
+			<button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="Toggle navigation">
+				<span class="bar"></span>
+				<span class="bar"></span>
+				<span class="bar"></span>
+			</button>
+			<nav class="nav" id="primaryNav" aria-label="Primary">
+				<ul class="nav-list">
+					<li><a href="index.html">Home</a></li>
+					<li><a href="accommodation.html">Accommodation</a></li>
+					<li><a href="dining.html">Dining</a></li>
+					<li><a href="index.html#contact" class="btn btn-primary">Book Now</a></li>
+				</ul>
+			</nav>
+		</div>
+	</header>
+
+	<section class="hero" style="background-image:url('assets/accomodation-01.jpg');">
+		<div class="hero-overlay"></div>
+		<div class="container hero-content">
+			<h1 class="hero-title">Accommodation</h1>
+			<p class="hero-tagline">Comfortable rooms and suites with modern amenities and warm hospitality.</p>
+		</div>
+	</section>
+
+	<section class="section">
+		<div class="container">
+			<h2>Rooms & Suites</h2>
+			<p class="section-intro">Pre‑booking available for large numbers and reservations. Early check‑in available at a fee; standard check‑in/out 10:00 hrs.</p>
+			<div class="gallery-grid masonry">
+				<figure class="tile" data-title="Canopy Bed">
+					<img src="assets/accomodation-01.jpg" alt="Zigih Hotel room canopy bed" loading="lazy" />
+				</figure>
+				<figure class="tile" data-title="Room Front View">
+					<img src="assets/accomodation-02.jpg" alt="Zigih Hotel room front view" loading="lazy" />
+				</figure>
+				<figure class="tile" data-title="Room Detail">
+					<img src="assets/accomodation-03.jpg" alt="Zigih Hotel room detail" loading="lazy" />
+				</figure>
+				<figure class="tile" data-title="Corridor">
+					<img src="assets/accomodation-04.jpg" alt="Zigih Hotel corridor" loading="lazy" />
+				</figure>
+				<figure class="tile" data-title="Courtyard">
+					<img src="assets/accomodation-05.jpg" alt="Zigih Hotel courtyard" loading="lazy" />
+				</figure>
+				<figure class="tile" data-title="Property View">
+					<img src="assets/accomodation-06.jpg" alt="Zigih Hotel additional view" loading="lazy" />
+				</figure>
+			</div>
+		</div>
+	</section>
+
+	<footer class="footer">
+		<div class="container footer-inner">
+			<div class="footer-links">
+				<a href="index.html">Home</a>
+				<a href="index.html#about">About</a>
+				<a href="accommodation.html">Accommodation</a>
+				<a href="dining.html">Dining</a>
+				<a href="index.html#location">Location</a>
+				<a href="index.html#contact">Contact</a>
+			</div>
+			<div class="footer-right">
+				<p>© <span id="year"></span> Zigih Hotel. All rights reserved.</p>
+				<a href="#top" class="back-to-top" aria-label="Back to top">Back to top ↑</a>
+			</div>
+		</div>
+	</footer>
+	<script src="script.js"></script>
+</body>
+</html> 
